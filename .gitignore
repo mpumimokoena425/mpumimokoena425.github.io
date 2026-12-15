@@ -1,0 +1,32 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+ 
+# Development environment
+.vscode/
+.idea/
+ 
+# Temporary files
+*.tmp
+*.log
+*.bak
+ 
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+ 
+# Dependencies
+node_modules/
+ 
+# Python cache
+__pycache__/
+*.pyc
+ 
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+ 
+# Build directories
+dist/
+build/

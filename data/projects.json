@@ -1,9 +1,42 @@
+
 [
     {
+        "id": "online-retail-analytics",
+        "title": "Online Retail Analytics",
+        "category": "Statistical Analysis",
+        "description": "An end-to-end statistical investigation of online retail transactions, combining hypothesis testing, bootstrap inference, customer segmentation, retention analysis and interactive business dashboards.",
+        "technologies": [
+            "Python",
+            "pandas",
+            "NumPy",
+            "SciPy",
+            "Scikit-learn",
+            "Statsmodels",
+            "Plotly"
+        ],
+        "methods": [
+            "Descriptive Statistics",
+            "Hypothesis Testing",
+            "Bootstrap Confidence Intervals",
+            "RFM Analysis",
+            "PCA",
+            "K-means Clustering",
+            "Cohort Retention Analysis"
+        ],
+        "image": "assets/images/online-retail.png",
+        "imageAlt": "Online Retail Analytics executive dashboard",
+        "repository": "https://github.com/mpumimokoena425/Online-Retail-Analytics-",
+        "caseStudy": "",
+        "kaggle": "",
+        "dashboard": "https://mpumimokoena425.github.io/Online-Retail-Analytics-/dashboards/",
+        "status": "Completed",
+        "featured": true
+    },
+    {
         "id": "hotel-booking-demand",
-        "title": "Hotel Booking Demand Analysis",
+        "title": "Hotel Booking Demand & Cancellation Risk Analysis",
         "category": "Business Intelligence",
-        "description": "An analytical exploration of hotel booking demand, cancellation behaviour and booking patterns using statistical analysis and business intelligence techniques.",
+        "description": "An end-to-end analysis of 119,390 hotel reservations, investigating cancellation patterns, booking lead times and revenue risk using Python, Excel and business intelligence techniques.",
         "technologies": [
             "Python",
             "Excel",
@@ -12,15 +45,16 @@
             "DAX"
         ],
         "methods": [
-            "Exploratory Data Analysis",
-            "Descriptive Statistics",
-            "Data Modelling",
+            "Data Quality Auditing",
+            "Dimensional Modelling",
+            "Star Schema",
+            "DAX Measures",
             "KPI Development",
-            "Data Visualisation"
+            "PivotCharts"
         ],
-        "image": "",
-        "imageAlt": "",
-        "repository": "",
+        "image": "assets/images/hotel-bookings.png",
+        "imageAlt": "Hotel Booking Demand executive dashboard",
+        "repository": "https://github.com/mpumimokoena425/hotel_booking_project",
         "caseStudy": "",
         "kaggle": "",
         "dashboard": "",
