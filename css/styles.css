@@ -1054,4 +1054,14 @@ img {
     }
 }
 
-
+.project-placeholder {
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background: var(--color-primary);
+    color: var(--color-accent);
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+    text-align: center;
+    border-bottom: 3px solid var(--color-accent);
+}

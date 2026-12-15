@@ -1,1 +1,30 @@
-[]
+[
+    {
+        "id": "hotel-booking-demand",
+        "title": "Hotel Booking Demand Analysis",
+        "category": "Business Intelligence",
+        "description": "An analytical exploration of hotel booking demand, cancellation behaviour and booking patterns using statistical analysis and business intelligence techniques.",
+        "technologies": [
+            "Python",
+            "Excel",
+            "Power Query",
+            "Power Pivot",
+            "DAX"
+        ],
+        "methods": [
+            "Exploratory Data Analysis",
+            "Descriptive Statistics",
+            "Data Modelling",
+            "KPI Development",
+            "Data Visualisation"
+        ],
+        "image": "",
+        "imageAlt": "",
+        "repository": "",
+        "caseStudy": "",
+        "kaggle": "",
+        "dashboard": "",
+        "status": "Completed",
+        "featured": true
+    }
+]
